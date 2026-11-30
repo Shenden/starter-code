@@ -3,6 +3,14 @@
     --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
     --font-poppins: 'Poppins', system-ui, -apple-system, sans-serif;
 
+    /* Font sizes */
+    --fs-small: 0.75rem;
+
+    /* Font weights */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-bold: 700;
+
     /* Brand Colors */
     --purple-100: oklch(95.6% 0.028 282);
     --purple-200: oklch(91.7% 0.049 281);
@@ -46,6 +54,8 @@
 
     /* Radius */
     --br-small: 0.25rem;
+     --br-medium: 0.75rem;
+
 }
 
 
@@ -63,6 +73,7 @@
 }
 
 img {
+    border-radius:var(--br-medium);
     max-width: 100%;
     height: auto;
     display: block;
@@ -177,11 +188,23 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 /* buttons */
 
 button, .main-nav-menu--reg-btn {
-     background-color: var(--purple-600);
+    background-color: var(--purple-600);
     border: 0;
     color: var(--white);
     cursor: pointer;
 }
+
+/* Badges */
+span.badges {
+    background-color: var(--purple-200);
+    color: var(--purple-600);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-small);
+    padding-inline: var(--spacing-medium);
+    text-transform:uppercase;
+}
+
+
 /* Main navigationn */
 
 .main-nav-header {
@@ -190,7 +213,7 @@ button, .main-nav-menu--reg-btn {
 
      .main-nav--logo-name {
         font-size: 1.2rem;
-        font-weight: 700;
+        font-weight: var(--fw-bold);
      }
 
      .search-icon  {
@@ -198,7 +221,7 @@ button, .main-nav-menu--reg-btn {
      }
 
      .main-nav-menu--links {
-         font-weight: 500;
+         font-weight: var(--fw-medium);
         li:first-child {
             color: var( --purple-400);
            
@@ -215,10 +238,40 @@ button, .main-nav-menu--reg-btn {
 
 /* Main Content */
 .main-content {
-    background-color: whitesmoke;
     max-width: 1920px;
     margin-inline: var(--margin-x-large);
     margin-block: var(--margin-large);
+
+
+.hero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    h1 {
+         max-width: 15ch;
+        font-weight: var(--fw-bold);
+        font-size: 4rem;
+    }
+    .hero--gallery {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 12px;
+
+      [data-grid="large-image"] {
+        grid-row: 1 / -1;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+    }
+
+   
+}
+
 }
 
 
