@@ -35,6 +35,14 @@
 
     /* Spacing */
     --spacing: 0.25rem;
+    --medium-spacing: 0.5rem;
+    --large-spacing: 2rem;
+
+       /*  Margins */
+    --margin-small: 1rem;
+    --margin-medium: 2rem;
+    --margin-large: 4rem;
+    --margin-x-large: 8rem;
 }
 
 
@@ -68,7 +76,7 @@ ul {
 
 
 html {
-    color-scheme: dark light;
+    
 }
 
 /*** Global/base styles ***/
@@ -161,4 +169,66 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* buttons */
+
+
+/* Main navigationn */
+
+.main-nav-header {
+     margin-inline: var(--margin-x-large);
+
+     .main-nav--logo-name {
+        font-size: 1.2rem;
+        font-weight: 700;
+     }
+
+     .search-icon  {
+       stroke: var( --purple-400);
+     }
+
+     .main-nav-menu--links {
+         font-weight: 500;
+        li:first-child {
+            color: var( --purple-400);
+           
+        }
+     }
+}
+
+
+/* Main Content */
+.main-content {
+    background-color: whitesmoke;
+    max-width: 1920px;
+    margin-inline: var(--margin-x-large);
+    margin-block: var(--margin-medium);
+}
+
+
+
+
+
+/* Utility classes */
+
+.u-flex {
+display: flex;
+}
+
+.u-flex-center {
+justify-content: center;
+align-items: center;
+}
+
+.u-flex-align-c {
+align-items: center;
+}
+
+.u-flex-space-between {
+justify-content: space-between;
+}
+
+.u-flex-gap {
+    gap: var(--large-spacing);
 }
