@@ -35,14 +35,17 @@
 
     /* Spacing */
     --spacing: 0.25rem;
-    --medium-spacing: 0.5rem;
-    --large-spacing: 2rem;
+    --spacing-medium: 0.5rem;
+    --spacing-large: 2rem;
 
        /*  Margins */
-    --margin-small: 1rem;
-    --margin-medium: 2rem;
+    --margin-small: 0.5rem;
+    --margin-medium: 1rem;
     --margin-large: 4rem;
     --margin-x-large: 8rem;
+
+    /* Radius */
+    --br-small: 0.25rem;
 }
 
 
@@ -173,10 +176,16 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 /* buttons */
 
-
+button, .main-nav-menu--reg-btn {
+     background-color: var(--purple-600);
+    border: 0;
+    color: var(--white);
+    cursor: pointer;
+}
 /* Main navigationn */
 
 .main-nav-header {
+     margin-block: var(--margin-medium);
      margin-inline: var(--margin-x-large);
 
      .main-nav--logo-name {
@@ -195,6 +204,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
            
         }
      }
+
+     .main-nav-menu--reg-btn{
+        border-radius: var(--br-small);
+        padding-inline: var(--spacing-large);
+        padding-block: var(--spacing-medium);
+     }
 }
 
 
@@ -203,7 +218,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     background-color: whitesmoke;
     max-width: 1920px;
     margin-inline: var(--margin-x-large);
-    margin-block: var(--margin-medium);
+    margin-block: var(--margin-large);
 }
 
 
@@ -211,6 +226,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 
 /* Utility classes */
+
+/* Flex */
 
 .u-flex {
 display: flex;
@@ -230,5 +247,15 @@ justify-content: space-between;
 }
 
 .u-flex-gap {
-    gap: var(--large-spacing);
+    gap: var(--spacing-large);
+}
+
+.u-flex-gap-small {
+    gap: var(--margin-small);
+}
+
+/* Margins */
+
+.u-margin-small-inline {
+    margin-inline: var(--margin-small);
 }
