@@ -208,12 +208,24 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 /* buttons */
 
-button, .main-nav-menu--reg-btn {
+button, 
+.main-nav-menu--reg-btn,
+.btn {
     background-color: var(--purple-600);
     border: 0;
+    border-radius: var(--br-small);
     color: var(--white);
     cursor: pointer;
+    padding-inline: var(--spacing-large);
+    padding-block: var(--spacing-medium);
 }
+
+[data-btn="stroked-btn"] {
+    background: transparent;
+    color: var(--purple-600);
+    border: solid 1px var(--purple-600);
+}
+
 
 /* Badges */
 span.badges {
@@ -222,8 +234,9 @@ span.badges {
     font-weight: var(--fw-bold);
     font-size: var(--fs-small);
     padding-inline: var(--spacing-medium);
-    margin-block-end: var(--margin-small);
+    margin-inline-end: auto;
     text-transform:uppercase;
+
 }
 
 
@@ -249,12 +262,6 @@ span.badges {
            
         }
      }
-
-     .main-nav-menu--reg-btn{
-        border-radius: var(--br-small);
-        padding-inline: var(--spacing-large);
-        padding-block: var(--spacing-medium);
-     }
 }
 
 
@@ -268,6 +275,8 @@ span.badges {
 .hero {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    gap:12px;
+    align-items: start;
     h1 {
          max-width: 15ch;
         font-weight: var(--fw-bold);
@@ -276,9 +285,10 @@ span.badges {
     .hero--gallery {
         display: grid;
         grid-template-columns: 3fr 2fr;
-        grid-template-rows: 1fr 1fr;
+        /* minmax(0, 1fr) removes automatic minimum-size constraint.*/
+         grid-template-rows: repeat(2, minmax(0, 1fr));
         gap: 12px;
-
+       height: 400px;
       [data-grid="large-image"] {
         grid-row: 1 / -1;
     }
@@ -288,23 +298,17 @@ span.badges {
         height: 100%;
         object-fit: cover;
         display: block;
-        overflow: hidden;
     }
     }
-
-   
 }
 
 .find-event {
-    background-color: red;
+    margin-block: var(--margin-medium);
+    background-color: var(--purple-100);
     
 }
 
 }
-
-
-
-
 
 /* Utility classes */
 
@@ -312,6 +316,11 @@ span.badges {
 
 .u-flex {
 display: flex;
+}
+
+.u-flex-direction-col {
+    flex-direction: column;
+    gap: 24px;
 }
 
 .u-flex-center {
@@ -335,8 +344,25 @@ justify-content: space-between;
     gap: var(--margin-small);
 }
 
+.u-flex-gap-medium {
+    gap: var(--margin-medium);
+}
+
 /* Margins */
 
 .u-margin-small-inline {
     margin-inline: var(--margin-small);
 }
+.u-margin-small-inline-end {
+    margin-inline-end: var(--margin-small);
+}
+
+
+    @media (max-width: 1024px) {
+  .main-content .hero {
+    grid-template-columns: 1fr;
+    }
+    .hero--gallery {
+        margin-block-start: var(--margin-medium);
+    }
+  }
