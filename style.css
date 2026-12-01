@@ -43,6 +43,7 @@
 
   /* Font sizes */
   --fs-small: 0.75rem;
+  --fs-medium: 1.5rem;
 
   /* Font weights */
   --fw-regular: 400;
@@ -142,7 +143,8 @@ h2,
 h3,
 h4,
 h5,
-h6 {
+h6,
+legend {
   font-family: var(--font-poppins);
   text-wrap: balance;
   line-height: 1.1;
@@ -150,6 +152,22 @@ h6 {
 
 p {
   text-wrap: pretty;
+}
+
+fieldset {
+  border: 0;
+}
+legend {
+  font-size: var(--fs-medium);
+  font-weight: var(--fw-bold);
+  padding-block: var(--spacing-large);
+}
+
+/* Inputs basic styling */
+input,
+select {
+  padding: var(--spacing-medium);
+  border: solid 1px var(--purple-200);
 }
 
 /* Custom premium scrollbar */
@@ -309,9 +327,15 @@ span.badges {
     }
   }
 
-  .find-event {
+  .event-calendar {
+    padding-block: var(--spacing-large);
     margin-block: var(--margin-medium);
     background-color: var(--purple-100);
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
   }
 }
 
@@ -331,6 +355,9 @@ span.badges {
 .u-flex-center {
   justify-content: center;
   align-items: center;
+}
+.u-flex-wrap {
+  flex-wrap: wrap;
 }
 
 .u-flex-align-c {

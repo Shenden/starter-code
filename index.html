@@ -77,8 +77,37 @@
             </div>
         </section>
 
-        <section class="find-event full-width">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo autem aperiam ad necessitatibus, facere obcaecati quidem aspernatur doloribus fugit, optio fugiat voluptatem! Nostrum, aliquam dolorum. Quaerat, quasi expedita. Eligendi, deserunt.</p>
+        <section class="event-calendar full-width">
+        <form action="" method="get">
+            <fieldset>
+                <legend>
+                    Hitta rätta evenmang
+                </legend>
+                <div class="u-flex u-flex-wrap u-flex-gap-small">
+                <div class="form-group">
+                    <label for="event-keyword">Sökord</label>
+                    <input type="text" name="event-keyword" id="event-keyword">
+                </div>
+
+                  <div class="form-group">
+                    <label for="event-category">Kategori</label>
+                   <select name="event-category" id="event-category" required>
+                     <option value="">Välj alternativ</option>
+                     <option value="konsert">Konsert</option>
+                     <option value="foto-show">Fotoutställning</option>
+                     </select>
+                </div>
+
+                   <div class="form-group">
+                    <label for="event-date">Datum</label>
+                    <input type="date" name="event-date" id="event-date" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Sök evenemang</button>
+                </div>
+
+            </fieldset>
+        </form>
         </section>
 <!-- Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet natus eligendi minima nemo fuga provident! Enim corrupti dolorem minus ipsam. Dicta aliquid eum at dignissimos perspiciatis neque unde, qui id. -->
     </main>
