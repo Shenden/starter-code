@@ -83,12 +83,12 @@
   /* Spacing */
   --spacing: 0.25rem;
   --spacing-medium: 0.5rem;
-  --spacing-large: 2rem;
+  --spacing-large: 1.5rem;
 
   /*  Margins */
   --margin-small: 0.5rem;
   --margin-medium: 1rem;
-  --margin-large: 4rem;
+  --margin-large: 3rem;
   --margin-x-large: 8rem;
 
   /* Radius */
@@ -300,7 +300,7 @@ span.badges {
   .hero {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    gap: 24px;
     align-items: start;
     h1 {
       max-width: 15ch;
@@ -329,7 +329,7 @@ span.badges {
 
   .event-calendar {
     padding-block: var(--spacing-large);
-    margin-block: var(--margin-medium);
+    margin-block: var(--margin-large);
     background-color: var(--purple-100);
     .form-group {
       display: flex;
@@ -339,6 +339,11 @@ span.badges {
     .btn-submit {
       align-self: flex-end;
     }
+  }
+  label {
+    font-size: var(--fs-small);
+    font-weight: var(--fw-bold);
+    padding-block: var(--spacing);
   }
 }
 
