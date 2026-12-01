@@ -229,6 +229,9 @@ button,
   cursor: pointer;
   padding-inline: var(--spacing-large);
   padding-block: var(--spacing-medium);
+  &:hover:not([data-btn="stroked-btn"]) {
+    background-color: var(--purple-800);
+  }
 }
 
 [data-btn="stroked-btn"] {
