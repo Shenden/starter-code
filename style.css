@@ -237,6 +237,10 @@ button,
   border: solid 1px var(--purple-600);
 }
 
+[data-btn="text-btn"] {
+  color: var(--purple-600);
+}
+
 /* Badges */
 span.badges {
   font-weight: var(--fw-medium);
