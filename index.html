@@ -17,7 +17,8 @@
 <body>
 
     <!-- Header -->
-    <header class="main-nav-header u-flex u-flex-space-between u-flex-align-c">
+    <header class="content-grid">
+        <div class="main-nav-header u-flex u-flex-space-between u-flex-align-c">
         
       <a href="/" class="u-flex u-flex-align-c">
             <!-- logo icon -->
@@ -38,20 +39,48 @@
             <li><a href="">Kontakt</a></li>
         </ul>
       </nav>
-      <div class="u-flex u-flex-align-c u-flex-gap-small">
+      <div class="u-flex u-flex-align-c u-flex-gap-medium">
         <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="11" cy="11" r="8"></circle>
         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
     </svg>
-      <a class="main-nav-menu--reg-btn">Skapa konto</a>
+      <a class="main-nav-menu--reg-btn btn">Skapa konto</a>
+      </div>
       </div>
     </header>
 
 
     <!-- Main content -->
-    <main class="main-content">
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet natus eligendi minima nemo fuga provident! Enim corrupti dolorem minus ipsam. Dicta aliquid eum at dignissimos perspiciatis neque unde, qui id.
+    <main class="main-content content-grid">
+        <section class="hero">
+            <div class="u-flex u-flex-direction-col">
+            <span class="badges">
+                <small>upptäck.upplev.minns</small></span>
+            <h1>Hitta lokala evenemang du kommer att älska</h1>
+
+            <p>Från konserter och marknader till workshops och familjeaktiviteter.
+            Upptäck vad som händer nära dig.
+            </p>
+              <div class="u-flex">
+                <a href="#" class="btn u-margin-small-inline-end " data-btn="filled-btn">Utforska evenmand</a>
+                <a href="#" class="btn" data-btn="stroked-btn">Se helgens tips</a>
+            </div>
+            </div>
+
+          
+
+            <div class="hero--gallery">
+                <div data-grid="large-image"><img src="https://picsum.photos/id/158/500/" alt="stroboskop ovanför publik på ett event med händer uppräckta"></div>
+                 <div><img src="https://picsum.photos/id/91/200" alt="svartvitt foto av en man som korrigerar linsen på sin kamera"></div>
+                  <div><img src="https://picsum.photos/id/171/200" alt="Bild tagen inomhus från fönstret med regndroppar på som blickar ut över en gata med lampor"></div>
+            </div>
+        </section>
+
+        <section class="find-event full-width">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo autem aperiam ad necessitatibus, facere obcaecati quidem aspernatur doloribus fugit, optio fugiat voluptatem! Nostrum, aliquam dolorum. Quaerat, quasi expedita. Eligendi, deserunt.</p>
+        </section>
+<!-- Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet natus eligendi minima nemo fuga provident! Enim corrupti dolorem minus ipsam. Dicta aliquid eum at dignissimos perspiciatis neque unde, qui id. -->
     </main>
 
     <!-- Footer -->
