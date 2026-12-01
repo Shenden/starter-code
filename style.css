@@ -430,6 +430,10 @@ span.badges {
   margin-inline-end: var(--margin-small);
 }
 
+.u-margin-block-medium {
+  margin-block-end: var(--margin-medium);
+}
+
 @media (max-width: 1024px) {
   .main-content .hero {
     grid-template-columns: 1fr;
