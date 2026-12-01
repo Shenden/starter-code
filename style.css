@@ -239,13 +239,36 @@ button,
 
 /* Badges */
 span.badges {
-  background-color: var(--purple-200);
-  color: var(--purple-600);
-  font-weight: var(--fw-bold);
+  font-weight: var(--fw-medium);
   font-size: var(--fs-small);
   padding-inline: var(--spacing-medium);
   margin-inline-end: auto;
   text-transform: uppercase;
+}
+
+[data-concert-badge] {
+  background-color: var(--purple-200);
+  color: var(--purple-600);
+}
+
+[data-market-badge] {
+  background-color: var(--emerald-100);
+  color: var(--emerald-800);
+}
+
+[data-workshop-badge] {
+  background-color: var(--orange-100);
+  color: var(--orange-800);
+}
+
+[data-family-badge] {
+  background-color: var(--pink-100);
+  color: var(--pink-800);
+}
+
+[data-sport-badge] {
+  background-color: var(--blue-100);
+  color: var(--blue-800);
 }
 
 /* Main navigationn */
@@ -339,7 +362,7 @@ span.badges {
 
   .card-bottom--content {
     border: solid 1px var(--gray-300);
-    padding: var(--spacing-medium);
+    padding: var(--spacing-large);
     border-bottom-left-radius: var(--br-small);
     border-bottom-right-radius: var(--br-small);
     .card--byline {
