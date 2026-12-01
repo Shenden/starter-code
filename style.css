@@ -336,6 +336,9 @@ span.badges {
       flex-direction: column;
       flex: 1;
     }
+    .btn-submit {
+      align-self: flex-end;
+    }
   }
 }
 
