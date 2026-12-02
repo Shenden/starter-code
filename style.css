@@ -233,7 +233,7 @@ input::placeholder {
 
 /* buttons */
 
-button,
+button:not(.hamburger-menu),
 .main-nav-menu--reg-btn,
 .btn {
   background-color: var(--purple-600);
@@ -246,6 +246,10 @@ button,
   &:hover:not([data-btn="stroked-btn"]) {
     background-color: var(--purple-800);
   }
+}
+.hamburger-menu {
+  border: 0;
+  background-color: transparent;
 }
 
 [data-btn="stroked-btn"] {
@@ -261,7 +265,7 @@ button,
 /* Badges */
 span.badges {
   border-radius: var(--br-small);
-  font-weight: var(--fw-medium);
+  font-weight: var(--fw-bold);
   font-size: var(--fs-small);
   padding-inline: var(--spacing);
   padding-block: var(--spacing);
@@ -309,6 +313,32 @@ span.badges {
     li:first-child {
       color: var(--purple-400);
     }
+  }
+}
+
+/* Desktop */
+
+.hamburger-menu {
+  display: none;
+}
+
+/* Tablet & Mobile  */
+
+@media (max-width: 900px) {
+  /* Hiding links */
+
+  .main-nav--menu {
+    display: none;
+  }
+  /* Hiding register button */
+
+  .main-nav-menu--reg-btn {
+    display: none;
+  }
+  /* Hiding register button */
+
+  .hamburger-menu {
+    display: block;
   }
 }
 
