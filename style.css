@@ -471,6 +471,7 @@ footer {
   background-color: var(--gray-950);
   color: var(--gray-300);
   padding-block: 4rem;
+  padding-inline: var(--spacing-large);
 
   .footer-wrapper {
     margin-inline: auto;
