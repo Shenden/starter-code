@@ -377,6 +377,11 @@ span.badges {
         object-fit: cover;
         display: block;
       }
+      @media (max-width: 900px) {
+        grid-template-columns: 2fr 1fr 1.5fr;
+        grid-template-rows: none;
+        height: auto;
+      }
     }
   }
 
@@ -569,7 +574,7 @@ footer {
   margin-block-end: var(--margin-medium);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 900px) {
   .main-content .hero {
     grid-template-columns: 1fr;
   }
