@@ -246,9 +246,11 @@ button,
 
 /* Badges */
 span.badges {
+  border-radius: var(--br-small);
   font-weight: var(--fw-medium);
   font-size: var(--fs-small);
-  padding-inline: var(--spacing-medium);
+  padding-inline: var(--spacing);
+  padding-block: var(--spacing);
   margin-inline-end: auto;
   text-transform: uppercase;
 }
@@ -369,10 +371,11 @@ span.badges {
 
   .card-bottom--content {
     border: solid 1px var(--gray-300);
+    border-top-color: transparent;
     padding: var(--spacing-large);
     border-bottom-left-radius: var(--br-small);
     border-bottom-right-radius: var(--br-small);
-    .card--byline {
+    .card-event--date {
       color: var(--gray-400);
     }
   }
