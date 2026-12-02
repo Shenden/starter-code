@@ -86,6 +86,7 @@
   --spacing: 0.25rem;
   --spacing-medium: 0.5rem;
   --spacing-large: 1.5rem;
+  --spacing-xl-large: 3rem;
 
   /*  Margins */
   --margin-small: 0.5rem;
@@ -467,6 +468,7 @@ span.badges {
     .benefit-wrapper {
       flex-direction: column;
       gap: 4rem;
+      padding-block: var(--spacing-xl-large);
     }
     .benefit-content--info {
       width: 100%;
@@ -492,7 +494,7 @@ footer {
     display: flex;
     flex-direction: column;
     grid-gap: 8px;
-    flex: 0 0 400px;
+    flex: 0 0 300px;
   }
   .footer-social-links a {
     display: flex;
@@ -503,7 +505,7 @@ footer {
     flex-shrink: 0;
     border-radius: 50%;
     border: solid 1px var(--gray-400);
-    color: var(--gray-400);
+    color: var(--gray-200);
   }
 
   .footer-social-links svg {
@@ -511,7 +513,7 @@ footer {
     height: 15px;
   }
   .footer-byline {
-    color: var(--gray-400);
+    color: var(--gray-200);
   }
   .footer-list {
     color: var(--gray-400);
