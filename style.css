@@ -463,6 +463,16 @@ span.badges {
       flex: 1;
     }
   }
+  @media (max-width: 768px) {
+    .benefit-wrapper {
+      flex-direction: column;
+      gap: 4rem;
+    }
+    .benefit-content--info {
+      width: 100%;
+      max-width: 80%;
+    }
+  }
 }
 
 /* Footer */
@@ -589,5 +599,16 @@ footer {
   }
   .hero--gallery {
     margin-block-start: var(--margin-medium);
+  }
+}
+
+@media (max-width: 500px) {
+  .main-content .hero h1 {
+    font-size: var(--fs-large);
+  }
+  .hero-btn-wrapper {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
   }
 }
