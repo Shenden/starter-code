@@ -442,7 +442,8 @@ span.badges {
   padding-block: var(--spacing-large);
 
   .benefit-content {
-    flex: 0 0 250px;
+    margin-inline: 12px;
+    flex: 0 1 250px;
   }
 
   .benefit-content-info--icon {
@@ -454,6 +455,13 @@ span.badges {
     width: 3rem;
     height: 3rem;
     flex-shrink: 0;
+  }
+  @media (max-width: 900px) {
+    .benefit-content {
+      flex-direction: column;
+      text-align: center;
+      flex: 1;
+    }
   }
 }
 
