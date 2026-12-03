@@ -139,9 +139,6 @@ span {
   display: inline-block;
 }
 
-html {
-}
-
 /*** Global/base styles ***/
 
 body {
@@ -358,7 +355,7 @@ span.badges {
     h1 {
       max-width: 15ch;
       font-weight: var(--fw-bold);
-      font-size: var(--fs-xl-large);
+      font-size: clamp(2.5rem, 5vw, var(--fs-xl-large));
     }
     .hero--gallery {
       display: grid;
@@ -387,9 +384,6 @@ span.badges {
       }
     }
     @media (max-width: 500px) {
-      h1 {
-        font-size: var(--fs-large);
-      }
       .hero-btn-wrapper {
         flex-direction: column;
         gap: 0.5rem;
