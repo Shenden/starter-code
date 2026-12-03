@@ -434,11 +434,12 @@ span.badges {
   gap: 12px;
 
   .card-bottom--content {
-    border: solid 1px var(--gray-300);
+    border: solid 1px var(--gray-100);
     border-top-color: transparent;
     padding: var(--spacing-large);
     border-bottom-left-radius: var(--br-small);
     border-bottom-right-radius: var(--br-small);
+    box-shadow: 1px 4px 17px -8px rgba(0, 0, 0, 0.1);
     .card-event--date {
       color: var(--gray-400);
     }
@@ -449,8 +450,8 @@ span.badges {
 }
 
 .event-cards .card img {
-  border-top-left-radius: var(--br-medium);
-  border-top-right-radius: var(--br-medium);
+  border-top-left-radius: var(--br-small);
+  border-top-right-radius: var(--br-small);
   width: 100%;
   height: 200px;
   object-fit: cover;
