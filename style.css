@@ -384,6 +384,9 @@ span.badges {
         height: auto;
         margin-block-start: var(--margin-medium);
       }
+      @media (max-width: 768px) {
+        grid-template-columns: repeat(3, 1fr);
+      }
     }
     @media (max-width: 500px) {
       .hero-btn-wrapper {
