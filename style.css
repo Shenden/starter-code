@@ -231,7 +231,7 @@ input::placeholder {
 
 /* buttons */
 
-button:not(.hamburger-menu),
+button:not(.hamburger-menu, .main-nav-actions--search-btn),
 .main-nav-menu--reg-btn,
 .btn {
   background-color: var(--purple-600);
@@ -245,9 +245,11 @@ button:not(.hamburger-menu),
     background-color: var(--purple-800);
   }
 }
-.hamburger-menu {
+.hamburger-menu,
+.main-nav-actions--search-btn {
   border: 0;
   background-color: transparent;
+  cursor: pointer;
 }
 
 [data-btn="stroked-btn"] {
