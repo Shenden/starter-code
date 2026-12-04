@@ -349,6 +349,8 @@ span.badges {
   /*margin-inline: var(--margin-x-large);*/
   margin-block-start: var(--margin-large);
 
+  /* Hero  */
+
   .hero {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
